@@ -10,7 +10,7 @@ namespace workingwithdb.data
 {
   public class ShopContext : DbContext
   {  public DbSet<Products> Products { get; set; }
-     public DbSet<Category> Categories { get; set; }
+    
 
   protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
   {
